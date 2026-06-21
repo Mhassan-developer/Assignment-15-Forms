@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <center><h1>Form 1</h1></center>
+<form action="http://www.example.com/subscribe.php">
+
+    <fieldset>
+        <legend>Login</legend>
+
+        <p>Username*
+        <br>
+            <input type="text" name="Username" required>
+        </p>
+
+        <p>Password*
+        <br>
+            <input type="password" name="Password" required>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender*</legend>
+
+        <p><input type="radio" name="Gender" value="Male" required>Male 
+        <input type="radio" name="Gender" value="Female">Female
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Programming Skills</legend>
+
+        <p><input type="checkbox" name="P.Skills" value="Java">Java
+           <input type="checkbox" name="P.Skills" value="C++" checked>C++
+           <input type="checkbox" name="P.Skills" value="C#">C#
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Fruit</legend>
+
+        <p>Choose a Fruit:
+            <select name="Fruits">
+                <option value="Banana">Banana</option>
+                <option value="Mango">Mango</option>
+                <option value="Apple">Apple</option>
+            </select>
+        </p>
+    </fieldset>
+<br>
+    <textarea name="Comment" rows="4" cols="50" placeholder="Enter your comment here"></textarea>
+<br>
+    <button type="submit">SUBMIT</button>
+    <button type="reset">RESET</button>
+</form>
+
+
+<hr>
+<center><h1>Form 2</h1></center>
+
+<form action="http://www.example.com/subscribe.php">
+<p>Name:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" name="Username"></p>
+
+<p>Password:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="password" name="password"></p>
+
+<p>E-mail:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="email" name="E-mail"></p>
+
+<p>Phone No:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="text" name="Phone number"></p>
+
+<p>Sex:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="radio" name="Sex" value="Male">Male
+   <input type="radio" name="Sex" value="Female">Female
+</p>
+
+<p>D.O.B:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <select name="Date" >
+
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+</select>
+
+<select name="Month">
+
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+</select>
+
+<select name="Year">
+
+<option value="1990">1990</option>
+<option value="1991">1991</option>
+<option value="1992">1992</option>
+
+</select>
+</p>
+
+<p>Languages Known:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="checkbox" name="Languages" value="Telugu">Telugu
+
+<input type="checkbox" name="Languages" value="English">English
+<input type="checkbox" name="Languages" value="Tamil">Tamil
+<input type="checkbox" name="Languages" value="Hindi">Hindi
+
+
+</p>
+
+<p>Address:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <textarea name="Address" cols="50" rows="10"></textarea></p>
+
+
+<button type="submit">SUBMIT</button>
+<button type="reset">RESET</button>
+
+</form>
+<hr>
+
+
+<center><h1>Form 3</h1></center>
+
+<form action="http://www.example.com/subscribe.php">
+
+    <fieldset>
+        <p>Please enter your personal details:</p>
+
+        <p><b><u>F</u></b>irst Name:* &nbsp;&nbsp;<input type="text" name="First Name" required></p>
+        <p><b><u>L</u></b>ast Name:* &nbsp;&nbsp;<input type="text" name="Last Name" required></p>
+        <p>Street <b><u>A</u></b>ddress: &nbsp;&nbsp;<input type="text" name="Address" size="50"></p>
+        <p><b><u>T</u></b>own/city: &nbsp;&nbsp;<input type="text" name="town or city"></p>
+        <p>Post<b><u>c</u></b>ode/zip: &nbsp;&nbsp; <input type="text" name="zip code" size="5" maxlength="5"></p>
+        <p>Tele<b><u>p</u></b>hone: &nbsp;&nbsp; <input type="text" name="Telephone"></p>
+        <p><b><u>M</u></b>obile: &nbsp;&nbsp; <input type="text" name="Mobile"></p>
+        <p><b><u>E</u></b>mail-Address &nbsp;&nbsp; <input type="email" name="Email" size="45"></p>
+        <button type="submit">SUBMIT</button>
+    </fieldset>
+</form>
+
+
+<center><h1>Form 4</h1></center>
+
+
+<form action="http://www.example.com/subscribe.php">
+
+     <fieldset>
+        <legend>Name</legend>
+
+        <p>First Name
+            <br>
+            <input type="text" name="FirstName">
+        </p>
+
+        <p>Last Name
+            <br>
+            <input type="text" name="LastName">
+        </p>
+     </fieldset>
+
+     <fieldset>
+        <legend>Other Questions</legend>
+
+        <p>Choose a drink:
+            <br>
+            <input type="radio" name="drink" value="Coffee">Coffee
+            <br>
+            <input type="radio" name="drink" value="Tea" checked>Tea
+            <br>
+            <input type="radio" name="drink" value="Hot chocolate">Hot Chocolate
+        </p>
+
+        <p>What ice-cream do you like?
+            <br>
+            <input type="checkbox" name="ice-cream" value="Chocolate">Chocolate
+            <br>
+            <input type="checkbox" name="ice-cream" value="Chocolate Pudding">Chocolate Pudding
+            <br>
+            <input type="checkbox" name="ice-cream" value="Chocolate Peanut Butter" checked>Chocolate Peanut Butter
+            <br>
+            <input type="checkbox" name="ice-cream" value="Vanilla">Vanilla
+            <br>
+            <input type="checkbox" name="ice-cream" value="StrawBerry">Straw Berry
+     </p>
+
+     <p>Select a school:
+        <br>
+        <select name="school">
+            <option value="Haverd School">Haverd School</option>
+            <option value="Roots Intl School">Roots Intl School</option>
+        </select>
+     </p>
+
+     <p>Please provide comments:
+        <br>
+        <textarea name="comment" cols="50" rows="10"></textarea>
+     </p>
+     </fieldset>
+<br>
+     <button type="submit">SUBMIT</button>
+</form>
+
+
+<br>
+<br>
+<br>
+<br>
+<hr>
+<center><h1>Form 5</h1></center>
+
+<form action="http://www.example.com/subscribe.php">
+    <fieldset>
+        <legend>Employee Details</legend>
+
+        <p>First Name: <input type="text" name="First Name"></p>
+        <p>Last Name: <input type="text" name="Last Name"></p>
+        <p><input type="radio" name="Gender" value="Male">Male
+           <input type="radio" name="Gender" value="Female">Female
+        </p>
+
+        <p>Employee ID: <input type="text" name="E.ID"></p>
+        <p>Designation: <input type="text" name="Designation"></p>
+        <p>Phone Number: <input type="text" name="Phone Number"></p>
+
+        <button type="submit">SUBMIT</button>
+    </fieldset>
+</form>
+</body>
+</html>
